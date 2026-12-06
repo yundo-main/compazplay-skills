@@ -12,9 +12,14 @@ description: >-
 
 `compazplay`는 여러 교육 사이트를 **단일 Supabase 회원 DB·통합 인증**으로 연결하는 멀티사이트 교육 포털(SSO Learning Portal)입니다.
 
-- **메인 포털**: `https://compazplay.com` (Vercel 프로젝트: `compazplay-portal`)
-- **대표 연결 사이트**: `Ping9 Edu` (`https://ping9.compazplay.com`, 임시 `https://ping9-edu.vercel.app`)
-- **확장 교육 사이트**: `https://<course>.compazplay.com` (또는 외부 Notion / GitHub Pages 링크)
+- **메인 저장소 (통합 모노레포)**: `https://github.com/yundo-main/compazplay.git` (`pnpm + Turborepo`, 로컬 `/Users/jarrod/project/compazplay`)
+- **메인 포털**: `https://www.compazplay.com` (`apps/portal`, Vercel `compazplay-portal`)
+- **연결 교육 사이트**:
+  - `Ping9 Edu · 남극 기지` (`https://ping9.compazplay.com`, `apps/ping9/edu/app`, Vercel `compazplay-ping9`)
+  - `리눅스 쉘 실습 랩 · 쉘리아 대륙` (`https://linux.compazplay.com`, `apps/linux`, Vercel `compazplay-linux`)
+  - `SW 공학 아카데미 · 청사진 군도` (`https://sw.compazplay.com`, `apps/sw`, Vercel `compazplay-sw` — `compazplay-strategy-slg-ui` 적용)
+  - `데이터 분석 아카데미 · 메트리카 평원` (`https://data.compazplay.com`, `apps/data`, Vercel `compazplay-data` — `compazplay-strategy-slg-ui` 적용)
+- **공통 패키지**: `packages/registry` (`@compazplay/registry`), `packages/sso` (`@compazplay/sso`)
 - **스택**: Next.js 15 (App Router), React 19, TypeScript, Tailwind CSS v4, `@supabase/ssr`, Zod
 
 ## 2. 라우트 및 핵심 모듈 맵

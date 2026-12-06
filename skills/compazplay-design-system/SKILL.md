@@ -13,7 +13,9 @@ description: >-
 - **브랜드명**: `compazplay`
 - **핵심 메타포**: **“탐험가의 지도실 (Cartographer’s Study) — 빈티지 황동 나침반으로 나의 학습 항로를 탐색하는 공간”**
 - **핵심 에셋**: `public/images/compaz-compass.jpg` (빈티지 황동 나침반 + 고지도 양피지)
-- **전용 심볼**: `src/components/compass-logo.tsx` (`CompassLogo` SVG)
+- **전용 심볼**: `src/components/compass-logo.tsx` (`CompassLogo` — 원형 나침반 엠블럼 `compaz-traveler-emblem.jpg` / 하위 앱 `compaz-icon.png`)
+- **메인 복귀 아이콘 통일 규칙**: 모든 앱(포털·Ping9·리눅스·SW·데이터)과 심화 하위 페이지 상단 좌측에 동일한 `compazplay` 엠블럼 아이콘을 두고 클릭 시 `https://www.compazplay.com`(포털 내부에서는 `/` + 기본 세계 지도 뷰 초기화)으로 복귀시킵니다.
+- **전략 시뮬레이션(SLG) 대화형 교육 화면**: `sw.compazplay.com`(청사진 군도), `data.compazplay.com`(메트리카 평원)처럼 게임형 영지 지도 + 멘토 대화/의사결정 UI를 구축할 때는 전용 스킬 **`compazplay-strategy-slg-ui`**를 함께 적용합니다.
 - **무드**: Warm Antique Atelier / Explorer's Academy (차분한 고지도 양피지 + 앤티크 황동 골드 + 청동 파티나 그린)
 - **상세 컨셉 헌장 & AI 프롬프트 키트**: [references/brand-concept-charter.md](references/brand-concept-charter.md)
 
